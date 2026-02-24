@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { BondCalculationRequest, CouponFrequency, FormErrors } from '../types';
+import type { BondCalculationRequest, FormErrors } from '../types';
 
 interface BondFormProps {
   onSubmit: (data: BondCalculationRequest) => void;
